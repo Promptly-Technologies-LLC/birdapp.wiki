@@ -1,3 +1,4 @@
+``` json
 {
   "$schema": "http://json-schema.org/schema#",
   "type": "object",
@@ -1105,3 +1106,4 @@
     "upload-options"
   ]
 }
+```
